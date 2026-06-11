@@ -1,0 +1,39 @@
+Type: Project
+Package: linkedinGgplotViz
+Title: LinkedIn-Native ggplot Visualization Template
+Version: 0.0.0.9000
+Description: Reusable R project scaffold for data profiling, story selection, Quarto reporting, and LinkedIn-native ggplot chart exports.
+Authors@R: person("Project", "Owner", role = c("aut", "cre"), email = "you@example.com")
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.3)
+Imports:
+    broom,
+    cli,
+    colorspace,
+    cowplot,
+    fs,
+    ggforce,
+    gghighlight,
+    ggplot2,
+    ggrepel,
+    ggtext,
+    glue,
+    here,
+    janitor,
+    knitr,
+    lubridate,
+    maps,
+    patchwork,
+    ragg,
+    readr,
+    renv,
+    rmarkdown,
+    scales,
+    showtext,
+    skimr,
+    systemfonts,
+    tibble,
+    tidyr,
+    tidyverse

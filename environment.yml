@@ -1,0 +1,30 @@
+name: linkedin-ggplot-viz
+channels:
+  - conda-forge
+dependencies:
+  - r-base>=4.4
+  - quarto
+  - r-tidyverse
+  - r-janitor
+  - r-skimr
+  - r-here
+  - r-fs
+  - r-glue
+  - r-cli
+  - r-ragg
+  - r-showtext
+  - r-systemfonts
+  - r-ggtext
+  - r-ggrepel
+  - r-ggforce
+  - r-gghighlight
+  - r-patchwork
+  - r-cowplot
+  - r-scales
+  - r-colorspace
+  - r-lubridate
+  - r-maps
+  - r-knitr
+  - r-rmarkdown
+  - r-broom
+  - r-renv

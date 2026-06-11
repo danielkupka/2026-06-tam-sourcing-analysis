@@ -1,0 +1,89 @@
+---
+title: "Analysis Report"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    theme: cosmo
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r setup}
+library(tidyverse)
+library(here)
+library(fs)
+
+source(here("theme", "clay_ggplot.R"))
+source(here("scripts", "_dataset.R"))
+
+data_file <- resolve_data_file(required = FALSE)
+```
+
+## Brief
+
+What question are we answering?
+
+- Audience:
+- Context:
+- Why this matters:
+- Expected LinkedIn takeaway:
+
+## Data Sanity Check
+
+```{r data-load}
+if (!is.na(data_file)) {
+  df <- read_project_csv(data_file)
+  tibble(
+    metric = c("Rows", "Columns", "Duplicate rows"),
+    value = c(nrow(df), ncol(df), sum(duplicated(df)))
+  )
+} else {
+  tibble(
+    metric = "Status",
+    value = "No CSV found in data/raw/. Add data or set DATA_FILE."
+  )
+}
+```
+
+## Story Angle
+
+Chosen direction:
+
+- Working headline:
+- Key contrast or pattern:
+- Validation checks completed:
+- Caveats:
+
+## LinkedIn Chart Drafts
+
+Exported chart files live in `output/charts/`.
+
+```{r chart-preview}
+if (file_exists(here("output", "charts", "draft_square.png"))) {
+  knitr::include_graphics(here("output", "charts", "draft_square.png"))
+}
+```
+
+## Sample Location Map
+
+```{r map-preview}
+if (file_exists(here("output", "charts", "sample_location_map_square.png"))) {
+  knitr::include_graphics(here("output", "charts", "sample_location_map_square.png"))
+}
+```
+
+## Key Findings
+
+1. Finding:
+2. Evidence:
+3. So what:
+
+## Final Notes
+
+- Source:
+- Method:
+- Limitations:
+- Suggested post hook:
